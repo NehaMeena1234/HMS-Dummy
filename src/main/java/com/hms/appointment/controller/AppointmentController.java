@@ -26,6 +26,7 @@ import org.springframework.web.bind.annotation.*;
 @SecurityRequirement(name = "bearerAuth")
 public class AppointmentController {
 
+    // Git commoit comment
     private final AppointmentService appointmentService;
 
     @PostMapping
